@@ -1,0 +1,4454 @@
+{
+  "listings": [
+    {
+      "id": "REF-1000",
+      "zone": "Chamberí",
+      "tipologia": "Ático",
+      "m2": 61,
+      "habitaciones": 2,
+      "precio": 336056,
+      "precio_m2": 5509,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 174
+    },
+    {
+      "id": "REF-1001",
+      "zone": "Chamberí",
+      "tipologia": "Piso",
+      "m2": 206,
+      "habitaciones": 1,
+      "precio": 1044211,
+      "precio_m2": 5069,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 155
+    },
+    {
+      "id": "REF-1002",
+      "zone": "Salamanca",
+      "tipologia": "Chalet",
+      "m2": 198,
+      "habitaciones": 4,
+      "precio": 1072245,
+      "precio_m2": 5415,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 72
+    },
+    {
+      "id": "REF-1003",
+      "zone": "Salamanca",
+      "tipologia": "Estudio",
+      "m2": 249,
+      "habitaciones": 3,
+      "precio": 1585112,
+      "precio_m2": 6366,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 87
+    },
+    {
+      "id": "REF-1004",
+      "zone": "Chamberí",
+      "tipologia": "Dúplex",
+      "m2": 78,
+      "habitaciones": 3,
+      "precio": 390870,
+      "precio_m2": 5011,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 118
+    },
+    {
+      "id": "REF-1005",
+      "zone": "Chamberí",
+      "tipologia": "Dúplex",
+      "m2": 151,
+      "habitaciones": 5,
+      "precio": 694072,
+      "precio_m2": 4597,
+      "estado": "Reservado",
+      "portal": "Fotocasa",
+      "dias_mercado": 148
+    },
+    {
+      "id": "REF-1006",
+      "zone": "Arganzuela",
+      "tipologia": "Ático",
+      "m2": 235,
+      "habitaciones": 3,
+      "precio": 802610,
+      "precio_m2": 3415,
+      "estado": "Vendido",
+      "portal": "Idealista",
+      "dias_mercado": 26
+    },
+    {
+      "id": "REF-1007",
+      "zone": "Hortaleza",
+      "tipologia": "Dúplex",
+      "m2": 126,
+      "habitaciones": 2,
+      "precio": 429437,
+      "precio_m2": 3408,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 172
+    },
+    {
+      "id": "REF-1008",
+      "zone": "Carabanchel",
+      "tipologia": "Piso",
+      "m2": 234,
+      "habitaciones": 5,
+      "precio": 768783,
+      "precio_m2": 3285,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 63
+    },
+    {
+      "id": "REF-1009",
+      "zone": "Retiro",
+      "tipologia": "Chalet",
+      "m2": 173,
+      "habitaciones": 2,
+      "precio": 832825,
+      "precio_m2": 4814,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 59
+    },
+    {
+      "id": "REF-1010",
+      "zone": "Salamanca",
+      "tipologia": "Dúplex",
+      "m2": 261,
+      "habitaciones": 1,
+      "precio": 1461077,
+      "precio_m2": 5598,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 81
+    },
+    {
+      "id": "REF-1011",
+      "zone": "Arganzuela",
+      "tipologia": "Estudio",
+      "m2": 222,
+      "habitaciones": 2,
+      "precio": 856078,
+      "precio_m2": 3856,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 144
+    },
+    {
+      "id": "REF-1012",
+      "zone": "Carabanchel",
+      "tipologia": "Chalet",
+      "m2": 246,
+      "habitaciones": 4,
+      "precio": 740393,
+      "precio_m2": 3010,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 131
+    },
+    {
+      "id": "REF-1013",
+      "zone": "Tetuán",
+      "tipologia": "Piso",
+      "m2": 78,
+      "habitaciones": 2,
+      "precio": 304404,
+      "precio_m2": 3903,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 109
+    },
+    {
+      "id": "REF-1014",
+      "zone": "Chamberí",
+      "tipologia": "Estudio",
+      "m2": 153,
+      "habitaciones": 5,
+      "precio": 767063,
+      "precio_m2": 5013,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 3
+    },
+    {
+      "id": "REF-1015",
+      "zone": "Chamberí",
+      "tipologia": "Dúplex",
+      "m2": 229,
+      "habitaciones": 3,
+      "precio": 1306754,
+      "precio_m2": 5706,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 41
+    },
+    {
+      "id": "REF-1016",
+      "zone": "Tetuán",
+      "tipologia": "Dúplex",
+      "m2": 55,
+      "habitaciones": 5,
+      "precio": 225230,
+      "precio_m2": 4095,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 28
+    },
+    {
+      "id": "REF-1017",
+      "zone": "Carabanchel",
+      "tipologia": "Chalet",
+      "m2": 270,
+      "habitaciones": 2,
+      "precio": 824120,
+      "precio_m2": 3052,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 139
+    },
+    {
+      "id": "REF-1018",
+      "zone": "Salamanca",
+      "tipologia": "Piso",
+      "m2": 208,
+      "habitaciones": 1,
+      "precio": 1167218,
+      "precio_m2": 5612,
+      "estado": "Reservado",
+      "portal": "Fotocasa",
+      "dias_mercado": 62
+    },
+    {
+      "id": "REF-1019",
+      "zone": "Salamanca",
+      "tipologia": "Piso",
+      "m2": 116,
+      "habitaciones": 1,
+      "precio": 751559,
+      "precio_m2": 6479,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 137
+    },
+    {
+      "id": "REF-1020",
+      "zone": "Retiro",
+      "tipologia": "Chalet",
+      "m2": 87,
+      "habitaciones": 2,
+      "precio": 451081,
+      "precio_m2": 5185,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 109
+    },
+    {
+      "id": "REF-1021",
+      "zone": "Arganzuela",
+      "tipologia": "Ático",
+      "m2": 193,
+      "habitaciones": 3,
+      "precio": 794948,
+      "precio_m2": 4119,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 167
+    },
+    {
+      "id": "REF-1022",
+      "zone": "Vallecas",
+      "tipologia": "Estudio",
+      "m2": 167,
+      "habitaciones": 1,
+      "precio": 487561,
+      "precio_m2": 2920,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 87
+    },
+    {
+      "id": "REF-1023",
+      "zone": "Salamanca",
+      "tipologia": "Chalet",
+      "m2": 205,
+      "habitaciones": 2,
+      "precio": 1224145,
+      "precio_m2": 5971,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 162
+    },
+    {
+      "id": "REF-1024",
+      "zone": "Salamanca",
+      "tipologia": "Piso",
+      "m2": 113,
+      "habitaciones": 3,
+      "precio": 588679,
+      "precio_m2": 5210,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 72
+    },
+    {
+      "id": "REF-1025",
+      "zone": "Tetuán",
+      "tipologia": "Chalet",
+      "m2": 109,
+      "habitaciones": 5,
+      "precio": 402442,
+      "precio_m2": 3692,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 105
+    },
+    {
+      "id": "REF-1026",
+      "zone": "Arganzuela",
+      "tipologia": "Estudio",
+      "m2": 79,
+      "habitaciones": 3,
+      "precio": 272032,
+      "precio_m2": 3443,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 14
+    },
+    {
+      "id": "REF-1027",
+      "zone": "Chamberí",
+      "tipologia": "Dúplex",
+      "m2": 70,
+      "habitaciones": 1,
+      "precio": 352968,
+      "precio_m2": 5042,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 138
+    },
+    {
+      "id": "REF-1028",
+      "zone": "Tetuán",
+      "tipologia": "Dúplex",
+      "m2": 90,
+      "habitaciones": 4,
+      "precio": 322026,
+      "precio_m2": 3578,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 114
+    },
+    {
+      "id": "REF-1029",
+      "zone": "Chamberí",
+      "tipologia": "Chalet",
+      "m2": 67,
+      "habitaciones": 1,
+      "precio": 360862,
+      "precio_m2": 5386,
+      "estado": "Vendido",
+      "portal": "Idealista",
+      "dias_mercado": 43
+    },
+    {
+      "id": "REF-1030",
+      "zone": "Hortaleza",
+      "tipologia": "Estudio",
+      "m2": 179,
+      "habitaciones": 1,
+      "precio": 614665,
+      "precio_m2": 3434,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 100
+    },
+    {
+      "id": "REF-1031",
+      "zone": "Carabanchel",
+      "tipologia": "Dúplex",
+      "m2": 255,
+      "habitaciones": 4,
+      "precio": 807522,
+      "precio_m2": 3167,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 143
+    },
+    {
+      "id": "REF-1032",
+      "zone": "Tetuán",
+      "tipologia": "Ático",
+      "m2": 94,
+      "habitaciones": 1,
+      "precio": 315142,
+      "precio_m2": 3353,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 16
+    },
+    {
+      "id": "REF-1033",
+      "zone": "Vallecas",
+      "tipologia": "Estudio",
+      "m2": 69,
+      "habitaciones": 5,
+      "precio": 160300,
+      "precio_m2": 2323,
+      "estado": "Reservado",
+      "portal": "Habitaclia",
+      "dias_mercado": 41
+    },
+    {
+      "id": "REF-1034",
+      "zone": "Salamanca",
+      "tipologia": "Ático",
+      "m2": 185,
+      "habitaciones": 1,
+      "precio": 967449,
+      "precio_m2": 5229,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 61
+    },
+    {
+      "id": "REF-1035",
+      "zone": "Hortaleza",
+      "tipologia": "Chalet",
+      "m2": 85,
+      "habitaciones": 2,
+      "precio": 327792,
+      "precio_m2": 3856,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 159
+    },
+    {
+      "id": "REF-1036",
+      "zone": "Chamberí",
+      "tipologia": "Chalet",
+      "m2": 162,
+      "habitaciones": 5,
+      "precio": 873698,
+      "precio_m2": 5393,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 53
+    },
+    {
+      "id": "REF-1037",
+      "zone": "Vallecas",
+      "tipologia": "Ático",
+      "m2": 116,
+      "habitaciones": 3,
+      "precio": 287037,
+      "precio_m2": 2474,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 3
+    },
+    {
+      "id": "REF-1038",
+      "zone": "Tetuán",
+      "tipologia": "Piso",
+      "m2": 214,
+      "habitaciones": 1,
+      "precio": 885638,
+      "precio_m2": 4138,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 68
+    },
+    {
+      "id": "REF-1039",
+      "zone": "Retiro",
+      "tipologia": "Ático",
+      "m2": 144,
+      "habitaciones": 3,
+      "precio": 788743,
+      "precio_m2": 5477,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 140
+    },
+    {
+      "id": "REF-1040",
+      "zone": "Carabanchel",
+      "tipologia": "Chalet",
+      "m2": 211,
+      "habitaciones": 1,
+      "precio": 701017,
+      "precio_m2": 3322,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 77
+    },
+    {
+      "id": "REF-1041",
+      "zone": "Chamberí",
+      "tipologia": "Piso",
+      "m2": 279,
+      "habitaciones": 1,
+      "precio": 1303744,
+      "precio_m2": 4673,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 70
+    },
+    {
+      "id": "REF-1042",
+      "zone": "Carabanchel",
+      "tipologia": "Dúplex",
+      "m2": 209,
+      "habitaciones": 2,
+      "precio": 567836,
+      "precio_m2": 2717,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 130
+    },
+    {
+      "id": "REF-1043",
+      "zone": "Tetuán",
+      "tipologia": "Piso",
+      "m2": 119,
+      "habitaciones": 1,
+      "precio": 481710,
+      "precio_m2": 4048,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 12
+    },
+    {
+      "id": "REF-1044",
+      "zone": "Salamanca",
+      "tipologia": "Dúplex",
+      "m2": 140,
+      "habitaciones": 2,
+      "precio": 883620,
+      "precio_m2": 6312,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 110
+    },
+    {
+      "id": "REF-1045",
+      "zone": "Salamanca",
+      "tipologia": "Ático",
+      "m2": 83,
+      "habitaciones": 5,
+      "precio": 433412,
+      "precio_m2": 5222,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 150
+    },
+    {
+      "id": "REF-1046",
+      "zone": "Retiro",
+      "tipologia": "Dúplex",
+      "m2": 165,
+      "habitaciones": 3,
+      "precio": 739300,
+      "precio_m2": 4481,
+      "estado": "Reservado",
+      "portal": "Idealista",
+      "dias_mercado": 92
+    },
+    {
+      "id": "REF-1047",
+      "zone": "Arganzuela",
+      "tipologia": "Piso",
+      "m2": 229,
+      "habitaciones": 3,
+      "precio": 824404,
+      "precio_m2": 3600,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 159
+    },
+    {
+      "id": "REF-1048",
+      "zone": "Retiro",
+      "tipologia": "Ático",
+      "m2": 115,
+      "habitaciones": 4,
+      "precio": 627425,
+      "precio_m2": 5456,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 86
+    },
+    {
+      "id": "REF-1049",
+      "zone": "Hortaleza",
+      "tipologia": "Ático",
+      "m2": 260,
+      "habitaciones": 3,
+      "precio": 937813,
+      "precio_m2": 3607,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 28
+    },
+    {
+      "id": "REF-1050",
+      "zone": "Hortaleza",
+      "tipologia": "Estudio",
+      "m2": 278,
+      "habitaciones": 2,
+      "precio": 841658,
+      "precio_m2": 3028,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 90
+    },
+    {
+      "id": "REF-1051",
+      "zone": "Carabanchel",
+      "tipologia": "Ático",
+      "m2": 265,
+      "habitaciones": 2,
+      "precio": 841310,
+      "precio_m2": 3175,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 103
+    },
+    {
+      "id": "REF-1052",
+      "zone": "Vallecas",
+      "tipologia": "Dúplex",
+      "m2": 126,
+      "habitaciones": 3,
+      "precio": 364741,
+      "precio_m2": 2895,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 174
+    },
+    {
+      "id": "REF-1053",
+      "zone": "Vallecas",
+      "tipologia": "Dúplex",
+      "m2": 62,
+      "habitaciones": 2,
+      "precio": 146876,
+      "precio_m2": 2369,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 10
+    },
+    {
+      "id": "REF-1054",
+      "zone": "Chamberí",
+      "tipologia": "Dúplex",
+      "m2": 207,
+      "habitaciones": 4,
+      "precio": 1052883,
+      "precio_m2": 5086,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 30
+    },
+    {
+      "id": "REF-1055",
+      "zone": "Hortaleza",
+      "tipologia": "Piso",
+      "m2": 202,
+      "habitaciones": 4,
+      "precio": 639631,
+      "precio_m2": 3166,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 176
+    },
+    {
+      "id": "REF-1056",
+      "zone": "Arganzuela",
+      "tipologia": "Dúplex",
+      "m2": 148,
+      "habitaciones": 5,
+      "precio": 560403,
+      "precio_m2": 3787,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 77
+    },
+    {
+      "id": "REF-1057",
+      "zone": "Carabanchel",
+      "tipologia": "Estudio",
+      "m2": 225,
+      "habitaciones": 3,
+      "precio": 646148,
+      "precio_m2": 2872,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 108
+    },
+    {
+      "id": "REF-1058",
+      "zone": "Hortaleza",
+      "tipologia": "Ático",
+      "m2": 228,
+      "habitaciones": 5,
+      "precio": 838763,
+      "precio_m2": 3679,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 141
+    },
+    {
+      "id": "REF-1059",
+      "zone": "Salamanca",
+      "tipologia": "Estudio",
+      "m2": 132,
+      "habitaciones": 5,
+      "precio": 733036,
+      "precio_m2": 5553,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 120
+    },
+    {
+      "id": "REF-1060",
+      "zone": "Tetuán",
+      "tipologia": "Chalet",
+      "m2": 168,
+      "habitaciones": 4,
+      "precio": 642551,
+      "precio_m2": 3825,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 44
+    },
+    {
+      "id": "REF-1061",
+      "zone": "Chamberí",
+      "tipologia": "Chalet",
+      "m2": 127,
+      "habitaciones": 3,
+      "precio": 660117,
+      "precio_m2": 5198,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 173
+    },
+    {
+      "id": "REF-1062",
+      "zone": "Carabanchel",
+      "tipologia": "Ático",
+      "m2": 112,
+      "habitaciones": 1,
+      "precio": 356556,
+      "precio_m2": 3184,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 157
+    },
+    {
+      "id": "REF-1063",
+      "zone": "Chamberí",
+      "tipologia": "Chalet",
+      "m2": 171,
+      "habitaciones": 2,
+      "precio": 865035,
+      "precio_m2": 5059,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 127
+    },
+    {
+      "id": "REF-1064",
+      "zone": "Hortaleza",
+      "tipologia": "Piso",
+      "m2": 117,
+      "habitaciones": 1,
+      "precio": 365914,
+      "precio_m2": 3127,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 46
+    },
+    {
+      "id": "REF-1065",
+      "zone": "Tetuán",
+      "tipologia": "Piso",
+      "m2": 67,
+      "habitaciones": 4,
+      "precio": 248556,
+      "precio_m2": 3710,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 171
+    },
+    {
+      "id": "REF-1066",
+      "zone": "Vallecas",
+      "tipologia": "Chalet",
+      "m2": 248,
+      "habitaciones": 5,
+      "precio": 722617,
+      "precio_m2": 2914,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 115
+    },
+    {
+      "id": "REF-1067",
+      "zone": "Retiro",
+      "tipologia": "Estudio",
+      "m2": 245,
+      "habitaciones": 3,
+      "precio": 1335680,
+      "precio_m2": 5452,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 71
+    },
+    {
+      "id": "REF-1068",
+      "zone": "Tetuán",
+      "tipologia": "Estudio",
+      "m2": 215,
+      "habitaciones": 1,
+      "precio": 731117,
+      "precio_m2": 3401,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 70
+    },
+    {
+      "id": "REF-1069",
+      "zone": "Vallecas",
+      "tipologia": "Piso",
+      "m2": 136,
+      "habitaciones": 2,
+      "precio": 396427,
+      "precio_m2": 2915,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 178
+    },
+    {
+      "id": "REF-1070",
+      "zone": "Retiro",
+      "tipologia": "Estudio",
+      "m2": 235,
+      "habitaciones": 4,
+      "precio": 1079839,
+      "precio_m2": 4595,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 107
+    },
+    {
+      "id": "REF-1071",
+      "zone": "Salamanca",
+      "tipologia": "Estudio",
+      "m2": 107,
+      "habitaciones": 5,
+      "precio": 685688,
+      "precio_m2": 6408,
+      "estado": "Reservado",
+      "portal": "Idealista",
+      "dias_mercado": 148
+    },
+    {
+      "id": "REF-1072",
+      "zone": "Hortaleza",
+      "tipologia": "Dúplex",
+      "m2": 177,
+      "habitaciones": 3,
+      "precio": 530542,
+      "precio_m2": 2997,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 138
+    },
+    {
+      "id": "REF-1073",
+      "zone": "Arganzuela",
+      "tipologia": "Estudio",
+      "m2": 179,
+      "habitaciones": 4,
+      "precio": 638873,
+      "precio_m2": 3569,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 172
+    },
+    {
+      "id": "REF-1074",
+      "zone": "Hortaleza",
+      "tipologia": "Estudio",
+      "m2": 240,
+      "habitaciones": 2,
+      "precio": 754442,
+      "precio_m2": 3144,
+      "estado": "Vendido",
+      "portal": "Habitaclia",
+      "dias_mercado": 7
+    },
+    {
+      "id": "REF-1075",
+      "zone": "Hortaleza",
+      "tipologia": "Piso",
+      "m2": 206,
+      "habitaciones": 1,
+      "precio": 723083,
+      "precio_m2": 3510,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 119
+    },
+    {
+      "id": "REF-1076",
+      "zone": "Retiro",
+      "tipologia": "Dúplex",
+      "m2": 67,
+      "habitaciones": 2,
+      "precio": 311964,
+      "precio_m2": 4656,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 98
+    },
+    {
+      "id": "REF-1077",
+      "zone": "Carabanchel",
+      "tipologia": "Estudio",
+      "m2": 247,
+      "habitaciones": 3,
+      "precio": 814307,
+      "precio_m2": 3297,
+      "estado": "Reservado",
+      "portal": "Fotocasa",
+      "dias_mercado": 5
+    },
+    {
+      "id": "REF-1078",
+      "zone": "Salamanca",
+      "tipologia": "Piso",
+      "m2": 144,
+      "habitaciones": 1,
+      "precio": 785538,
+      "precio_m2": 5455,
+      "estado": "Precio reducido",
+      "portal": "Idealista",
+      "dias_mercado": 52
+    },
+    {
+      "id": "REF-1079",
+      "zone": "Salamanca",
+      "tipologia": "Ático",
+      "m2": 214,
+      "habitaciones": 4,
+      "precio": 1143322,
+      "precio_m2": 5343,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 56
+    },
+    {
+      "id": "REF-1080",
+      "zone": "Tetuán",
+      "tipologia": "Dúplex",
+      "m2": 234,
+      "habitaciones": 2,
+      "precio": 799594,
+      "precio_m2": 3417,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 30
+    },
+    {
+      "id": "REF-1081",
+      "zone": "Retiro",
+      "tipologia": "Piso",
+      "m2": 134,
+      "habitaciones": 3,
+      "precio": 596971,
+      "precio_m2": 4455,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 102
+    },
+    {
+      "id": "REF-1082",
+      "zone": "Arganzuela",
+      "tipologia": "Ático",
+      "m2": 74,
+      "habitaciones": 1,
+      "precio": 292410,
+      "precio_m2": 3951,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 176
+    },
+    {
+      "id": "REF-1083",
+      "zone": "Chamberí",
+      "tipologia": "Piso",
+      "m2": 258,
+      "habitaciones": 3,
+      "precio": 1507430,
+      "precio_m2": 5843,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 95
+    },
+    {
+      "id": "REF-1084",
+      "zone": "Chamberí",
+      "tipologia": "Piso",
+      "m2": 184,
+      "habitaciones": 4,
+      "precio": 989858,
+      "precio_m2": 5380,
+      "estado": "Reservado",
+      "portal": "Idealista",
+      "dias_mercado": 111
+    },
+    {
+      "id": "REF-1085",
+      "zone": "Vallecas",
+      "tipologia": "Estudio",
+      "m2": 217,
+      "habitaciones": 2,
+      "precio": 632313,
+      "precio_m2": 2914,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 134
+    },
+    {
+      "id": "REF-1086",
+      "zone": "Carabanchel",
+      "tipologia": "Chalet",
+      "m2": 212,
+      "habitaciones": 4,
+      "precio": 675181,
+      "precio_m2": 3185,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 152
+    },
+    {
+      "id": "REF-1087",
+      "zone": "Carabanchel",
+      "tipologia": "Piso",
+      "m2": 137,
+      "habitaciones": 3,
+      "precio": 440988,
+      "precio_m2": 3219,
+      "estado": "Reservado",
+      "portal": "Idealista",
+      "dias_mercado": 119
+    },
+    {
+      "id": "REF-1088",
+      "zone": "Hortaleza",
+      "tipologia": "Dúplex",
+      "m2": 141,
+      "habitaciones": 2,
+      "precio": 425586,
+      "precio_m2": 3018,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 67
+    },
+    {
+      "id": "REF-1089",
+      "zone": "Vallecas",
+      "tipologia": "Dúplex",
+      "m2": 126,
+      "habitaciones": 5,
+      "precio": 366154,
+      "precio_m2": 2906,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 22
+    },
+    {
+      "id": "REF-1090",
+      "zone": "Arganzuela",
+      "tipologia": "Chalet",
+      "m2": 239,
+      "habitaciones": 2,
+      "precio": 898877,
+      "precio_m2": 3761,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 126
+    },
+    {
+      "id": "REF-1091",
+      "zone": "Tetuán",
+      "tipologia": "Dúplex",
+      "m2": 257,
+      "habitaciones": 2,
+      "precio": 818483,
+      "precio_m2": 3185,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 79
+    },
+    {
+      "id": "REF-1092",
+      "zone": "Vallecas",
+      "tipologia": "Dúplex",
+      "m2": 176,
+      "habitaciones": 4,
+      "precio": 471070,
+      "precio_m2": 2677,
+      "estado": "Vendido",
+      "portal": "Habitaclia",
+      "dias_mercado": 85
+    },
+    {
+      "id": "REF-1093",
+      "zone": "Vallecas",
+      "tipologia": "Dúplex",
+      "m2": 234,
+      "habitaciones": 3,
+      "precio": 609927,
+      "precio_m2": 2607,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 50
+    },
+    {
+      "id": "REF-1094",
+      "zone": "Vallecas",
+      "tipologia": "Ático",
+      "m2": 85,
+      "habitaciones": 2,
+      "precio": 238807,
+      "precio_m2": 2809,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 71
+    },
+    {
+      "id": "REF-1095",
+      "zone": "Carabanchel",
+      "tipologia": "Dúplex",
+      "m2": 80,
+      "habitaciones": 2,
+      "precio": 256315,
+      "precio_m2": 3204,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 4
+    },
+    {
+      "id": "REF-1096",
+      "zone": "Retiro",
+      "tipologia": "Piso",
+      "m2": 125,
+      "habitaciones": 5,
+      "precio": 546527,
+      "precio_m2": 4372,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 164
+    },
+    {
+      "id": "REF-1097",
+      "zone": "Tetuán",
+      "tipologia": "Chalet",
+      "m2": 81,
+      "habitaciones": 3,
+      "precio": 325318,
+      "precio_m2": 4016,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 88
+    },
+    {
+      "id": "REF-1098",
+      "zone": "Retiro",
+      "tipologia": "Estudio",
+      "m2": 68,
+      "habitaciones": 1,
+      "precio": 315929,
+      "precio_m2": 4646,
+      "estado": "Reservado",
+      "portal": "Fotocasa",
+      "dias_mercado": 126
+    },
+    {
+      "id": "REF-1099",
+      "zone": "Chamberí",
+      "tipologia": "Piso",
+      "m2": 202,
+      "habitaciones": 2,
+      "precio": 1081658,
+      "precio_m2": 5355,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 78
+    },
+    {
+      "id": "REF-1100",
+      "zone": "Chamberí",
+      "tipologia": "Estudio",
+      "m2": 118,
+      "habitaciones": 5,
+      "precio": 548830,
+      "precio_m2": 4651,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 58
+    },
+    {
+      "id": "REF-1101",
+      "zone": "Hortaleza",
+      "tipologia": "Dúplex",
+      "m2": 170,
+      "habitaciones": 5,
+      "precio": 650421,
+      "precio_m2": 3826,
+      "estado": "Vendido",
+      "portal": "Fotocasa",
+      "dias_mercado": 146
+    },
+    {
+      "id": "REF-1102",
+      "zone": "Salamanca",
+      "tipologia": "Piso",
+      "m2": 211,
+      "habitaciones": 2,
+      "precio": 1394188,
+      "precio_m2": 6608,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 170
+    },
+    {
+      "id": "REF-1103",
+      "zone": "Chamberí",
+      "tipologia": "Chalet",
+      "m2": 95,
+      "habitaciones": 1,
+      "precio": 457737,
+      "precio_m2": 4818,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 116
+    },
+    {
+      "id": "REF-1104",
+      "zone": "Tetuán",
+      "tipologia": "Dúplex",
+      "m2": 129,
+      "habitaciones": 3,
+      "precio": 412764,
+      "precio_m2": 3200,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 19
+    },
+    {
+      "id": "REF-1105",
+      "zone": "Arganzuela",
+      "tipologia": "Chalet",
+      "m2": 122,
+      "habitaciones": 2,
+      "precio": 506582,
+      "precio_m2": 4152,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 58
+    },
+    {
+      "id": "REF-1106",
+      "zone": "Retiro",
+      "tipologia": "Piso",
+      "m2": 123,
+      "habitaciones": 1,
+      "precio": 664892,
+      "precio_m2": 5406,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 153
+    },
+    {
+      "id": "REF-1107",
+      "zone": "Carabanchel",
+      "tipologia": "Dúplex",
+      "m2": 167,
+      "habitaciones": 4,
+      "precio": 442444,
+      "precio_m2": 2649,
+      "estado": "Reservado",
+      "portal": "Habitaclia",
+      "dias_mercado": 139
+    },
+    {
+      "id": "REF-1108",
+      "zone": "Tetuán",
+      "tipologia": "Piso",
+      "m2": 167,
+      "habitaciones": 4,
+      "precio": 542113,
+      "precio_m2": 3246,
+      "estado": "Precio reducido",
+      "portal": "Habitaclia",
+      "dias_mercado": 65
+    },
+    {
+      "id": "REF-1109",
+      "zone": "Salamanca",
+      "tipologia": "Chalet",
+      "m2": 78,
+      "habitaciones": 5,
+      "precio": 426074,
+      "precio_m2": 5462,
+      "estado": "Vendido",
+      "portal": "Habitaclia",
+      "dias_mercado": 69
+    },
+    {
+      "id": "REF-1110",
+      "zone": "Salamanca",
+      "tipologia": "Estudio",
+      "m2": 250,
+      "habitaciones": 5,
+      "precio": 1572079,
+      "precio_m2": 6288,
+      "estado": "Precio reducido",
+      "portal": "Fotocasa",
+      "dias_mercado": 47
+    },
+    {
+      "id": "REF-1111",
+      "zone": "Hortaleza",
+      "tipologia": "Piso",
+      "m2": 217,
+      "habitaciones": 4,
+      "precio": 811466,
+      "precio_m2": 3739,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 83
+    },
+    {
+      "id": "REF-1112",
+      "zone": "Chamberí",
+      "tipologia": "Estudio",
+      "m2": 274,
+      "habitaciones": 4,
+      "precio": 1290390,
+      "precio_m2": 4709,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 141
+    },
+    {
+      "id": "REF-1113",
+      "zone": "Salamanca",
+      "tipologia": "Dúplex",
+      "m2": 171,
+      "habitaciones": 3,
+      "precio": 896365,
+      "precio_m2": 5242,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 132
+    },
+    {
+      "id": "REF-1114",
+      "zone": "Salamanca",
+      "tipologia": "Estudio",
+      "m2": 223,
+      "habitaciones": 4,
+      "precio": 1441790,
+      "precio_m2": 6465,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 93
+    },
+    {
+      "id": "REF-1115",
+      "zone": "Tetuán",
+      "tipologia": "Piso",
+      "m2": 215,
+      "habitaciones": 2,
+      "precio": 773497,
+      "precio_m2": 3598,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 74
+    },
+    {
+      "id": "REF-1116",
+      "zone": "Tetuán",
+      "tipologia": "Piso",
+      "m2": 280,
+      "habitaciones": 1,
+      "precio": 1077075,
+      "precio_m2": 3847,
+      "estado": "Vendido",
+      "portal": "Habitaclia",
+      "dias_mercado": 62
+    },
+    {
+      "id": "REF-1117",
+      "zone": "Retiro",
+      "tipologia": "Chalet",
+      "m2": 134,
+      "habitaciones": 4,
+      "precio": 675461,
+      "precio_m2": 5041,
+      "estado": "Activo",
+      "portal": "Idealista",
+      "dias_mercado": 119
+    },
+    {
+      "id": "REF-1118",
+      "zone": "Chamberí",
+      "tipologia": "Estudio",
+      "m2": 220,
+      "habitaciones": 3,
+      "precio": 1239449,
+      "precio_m2": 5634,
+      "estado": "Activo",
+      "portal": "Fotocasa",
+      "dias_mercado": 107
+    },
+    {
+      "id": "REF-1119",
+      "zone": "Tetuán",
+      "tipologia": "Chalet",
+      "m2": 175,
+      "habitaciones": 2,
+      "precio": 595858,
+      "precio_m2": 3405,
+      "estado": "Activo",
+      "portal": "Habitaclia",
+      "dias_mercado": 131
+    }
+  ],
+  "price_history": {
+    "Salamanca": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 5840
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 5809
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 5770
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 5813
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 5865
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 5857
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 5902
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 5886
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 5839
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 5877
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 5928
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 5949
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 5979
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 6034
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 6039
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 6049
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 6040
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 6083
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 6080
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 6144
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 6201
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 6273
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 6252
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 6249
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 6305
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 6306
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 6295
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 6304
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 6368
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 6365
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 6439
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 6489
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 6521
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 6488
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 6561
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 6525
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 6598
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 6589
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 6549
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 6607
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 6567
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 6634
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 6582
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 6548
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 6609
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 6684
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 6640
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 6690
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 6671
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 6700
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 6699
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 6656
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 6646
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 6682
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 6699
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 6773
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 6803
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 6869
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 6881
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 6900
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 6930
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 6907
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 6946
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 6930
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 6906
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 6863
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 6942
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 6992
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 7034
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 6991
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 6958
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 6944
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 6892
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 6881
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 6833
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 6827
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 6831
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 6809
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 6810
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 6848
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 6817
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 6786
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 6814
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 6811
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 6849
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 6862
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 6887
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 6863
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 6895
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 6903
+      }
+    ],
+    "Chamberí": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 5127
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 5178
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 5184
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 5172
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 5187
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 5153
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 5209
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 5270
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 5259
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 5318
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 5348
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 5354
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 5343
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 5407
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 5456
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 5423
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 5420
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 5415
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 5403
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 5435
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 5393
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 5439
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 5438
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 5395
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 5445
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 5486
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 5548
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 5604
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 5642
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 5690
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 5747
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 5790
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 5770
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 5816
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 5794
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 5769
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 5751
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 5791
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 5833
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 5865
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 5834
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 5798
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 5824
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 5781
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 5825
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 5782
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 5777
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 5745
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 5803
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 5794
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 5795
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 5771
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 5815
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 5870
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 5865
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 5876
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 5861
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 5833
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 5892
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 5956
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 6023
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 6010
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 6066
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 6115
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 6123
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 6083
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 6126
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 6104
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 6137
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 6170
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 6169
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 6223
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 6242
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 6203
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 6202
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 6185
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 6150
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 6146
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 6188
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 6170
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 6167
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 6196
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 6192
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 6226
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 6234
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 6261
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 6329
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 6319
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 6345
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 6376
+      }
+    ],
+    "Retiro": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 4923
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 4929
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 4958
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 4982
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 4953
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 4917
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 4881
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 4939
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 4910
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 4893
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 4906
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 4904
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 4901
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 4954
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 4983
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 4996
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 5014
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 5046
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 5094
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 5119
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 5163
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 5185
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 5240
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 5227
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 5257
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 5237
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 5241
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 5223
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 5219
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 5279
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 5275
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 5327
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 5353
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 5316
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 5302
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 5362
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 5420
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 5465
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 5431
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 5410
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 5435
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 5497
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 5458
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 5450
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 5514
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 5556
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 5534
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 5581
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 5598
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 5618
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 5664
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 5645
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 5687
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 5731
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 5753
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 5738
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 5805
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 5873
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 5889
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 5935
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 5900
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 5955
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 5923
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 5918
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 5963
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 5985
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 5939
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 5923
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 5890
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 5892
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 5858
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 5818
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 5823
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 5818
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 5840
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 5846
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 5825
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 5850
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 5888
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 5947
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 5977
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 5965
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 5994
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 5949
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 6020
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 6073
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 6076
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 6040
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 6077
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 6082
+      }
+    ],
+    "Arganzuela": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 3837
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 3831
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 3811
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 3790
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 3807
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 3821
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 3844
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 3842
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 3857
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 3848
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 3856
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 3858
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 3888
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 3865
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 3884
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 3921
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 3932
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 3968
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 3970
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 4008
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 4009
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 4043
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 4042
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 4068
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 4060
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 4052
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 4040
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 4084
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 4107
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 4113
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 4087
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 4061
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 4063
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 4091
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 4088
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 4065
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 4037
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 4081
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 4094
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 4116
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 4116
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 4154
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 4198
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 4199
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 4242
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 4212
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 4202
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 4194
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 4169
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 4177
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 4156
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 4162
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 4199
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 4194
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 4207
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 4183
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 4172
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 4157
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 4159
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 4172
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 4202
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 4220
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 4243
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 4256
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 4273
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 4295
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 4320
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 4287
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 4276
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 4306
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 4350
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 4345
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 4326
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 4303
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 4325
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 4296
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 4325
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 4374
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 4347
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 4358
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 4355
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 4359
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 4337
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 4329
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 4322
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 4368
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 4385
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 4427
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 4405
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 4436
+      }
+    ],
+    "Carabanchel": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 2879
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 2860
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 2862
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 2863
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 2874
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 2874
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 2863
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 2869
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 2865
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 2848
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 2863
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 2874
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 2881
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 2875
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 2864
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 2897
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 2876
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 2864
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 2895
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 2916
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 2937
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 2930
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 2913
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 2918
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 2919
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 2903
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 2910
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 2900
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 2909
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 2924
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 2921
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 2920
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 2939
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 2941
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 2944
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 2925
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 2919
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 2920
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 2920
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 2934
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 2927
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 2927
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 2960
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 2946
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 2978
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 2981
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 2998
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 2995
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 2997
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 2979
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 2981
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 2981
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 2961
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 2988
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 3008
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 2997
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 3019
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 2999
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 3012
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 3019
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 3006
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 3028
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 3025
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 3058
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 3073
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 3057
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 3038
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 3029
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 3015
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 3000
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 3021
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 3001
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 3034
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 3047
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 3050
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 3059
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 3069
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 3086
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 3115
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 3130
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 3166
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 3161
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 3197
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 3191
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 3193
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 3197
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 3211
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 3236
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 3248
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 3244
+      }
+    ],
+    "Vallecas": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 2583
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 2586
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 2567
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 2565
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 2559
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 2571
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 2600
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 2583
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 2593
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 2592
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 2601
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 2629
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 2646
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 2627
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 2653
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 2662
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 2650
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 2660
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 2665
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 2694
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 2696
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 2718
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 2741
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 2772
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 2754
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 2767
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 2747
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 2763
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 2795
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 2801
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 2812
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 2809
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 2838
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 2837
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 2858
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 2873
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 2853
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 2866
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 2862
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 2857
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 2866
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 2865
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 2856
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 2881
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 2913
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 2924
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 2909
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 2890
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 2905
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 2935
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 2929
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 2943
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 2958
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 2941
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 2959
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 2940
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 2949
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 2963
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 2958
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 2941
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 2958
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 2990
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 3025
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 3056
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 3037
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 3053
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 3059
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 3035
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 3029
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 3062
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 3058
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 3080
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 3067
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 3103
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 3087
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 3080
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 3103
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 3109
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 3117
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 3138
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 3145
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 3161
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 3191
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 3204
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 3216
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 3200
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 3185
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 3203
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 3217
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 3249
+      }
+    ],
+    "Hortaleza": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 3421
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 3396
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 3393
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 3414
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 3452
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 3466
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 3490
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 3516
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 3504
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 3492
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 3531
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 3558
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 3593
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 3578
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 3597
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 3609
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 3611
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 3637
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 3664
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 3671
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 3672
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 3654
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 3639
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 3653
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 3687
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 3661
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 3666
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 3663
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 3702
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 3725
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 3733
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 3712
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 3688
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 3670
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 3673
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 3681
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 3712
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 3689
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 3726
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 3757
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 3793
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 3833
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 3834
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 3833
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 3831
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 3829
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 3804
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 3790
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 3783
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 3760
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 3783
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 3778
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 3758
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 3730
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 3768
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 3773
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 3805
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 3832
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 3837
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 3853
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 3891
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 3861
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 3846
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 3826
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 3867
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 3883
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 3884
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 3913
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 3900
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 3878
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 3865
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 3883
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 3900
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 3873
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 3906
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 3913
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 3923
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 3941
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 3954
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 3979
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 3970
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 3938
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 3934
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 3947
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 3930
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 3951
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 3960
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 3956
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 3999
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 4010
+      }
+    ],
+    "Tetuán": [
+      {
+        "date": "2026-01-07",
+        "precio_m2": 3627
+      },
+      {
+        "date": "2026-01-08",
+        "precio_m2": 3634
+      },
+      {
+        "date": "2026-01-09",
+        "precio_m2": 3606
+      },
+      {
+        "date": "2026-01-10",
+        "precio_m2": 3640
+      },
+      {
+        "date": "2026-01-11",
+        "precio_m2": 3614
+      },
+      {
+        "date": "2026-01-12",
+        "precio_m2": 3613
+      },
+      {
+        "date": "2026-01-13",
+        "precio_m2": 3611
+      },
+      {
+        "date": "2026-01-14",
+        "precio_m2": 3636
+      },
+      {
+        "date": "2026-01-15",
+        "precio_m2": 3632
+      },
+      {
+        "date": "2026-01-16",
+        "precio_m2": 3607
+      },
+      {
+        "date": "2026-01-17",
+        "precio_m2": 3595
+      },
+      {
+        "date": "2026-01-18",
+        "precio_m2": 3613
+      },
+      {
+        "date": "2026-01-19",
+        "precio_m2": 3591
+      },
+      {
+        "date": "2026-01-20",
+        "precio_m2": 3604
+      },
+      {
+        "date": "2026-01-21",
+        "precio_m2": 3629
+      },
+      {
+        "date": "2026-01-22",
+        "precio_m2": 3609
+      },
+      {
+        "date": "2026-01-23",
+        "precio_m2": 3605
+      },
+      {
+        "date": "2026-01-24",
+        "precio_m2": 3600
+      },
+      {
+        "date": "2026-01-25",
+        "precio_m2": 3617
+      },
+      {
+        "date": "2026-01-26",
+        "precio_m2": 3648
+      },
+      {
+        "date": "2026-01-27",
+        "precio_m2": 3668
+      },
+      {
+        "date": "2026-01-28",
+        "precio_m2": 3710
+      },
+      {
+        "date": "2026-01-29",
+        "precio_m2": 3715
+      },
+      {
+        "date": "2026-01-30",
+        "precio_m2": 3698
+      },
+      {
+        "date": "2026-01-31",
+        "precio_m2": 3678
+      },
+      {
+        "date": "2026-02-01",
+        "precio_m2": 3701
+      },
+      {
+        "date": "2026-02-02",
+        "precio_m2": 3741
+      },
+      {
+        "date": "2026-02-03",
+        "precio_m2": 3713
+      },
+      {
+        "date": "2026-02-04",
+        "precio_m2": 3698
+      },
+      {
+        "date": "2026-02-05",
+        "precio_m2": 3726
+      },
+      {
+        "date": "2026-02-06",
+        "precio_m2": 3762
+      },
+      {
+        "date": "2026-02-07",
+        "precio_m2": 3755
+      },
+      {
+        "date": "2026-02-08",
+        "precio_m2": 3748
+      },
+      {
+        "date": "2026-02-09",
+        "precio_m2": 3747
+      },
+      {
+        "date": "2026-02-10",
+        "precio_m2": 3778
+      },
+      {
+        "date": "2026-02-11",
+        "precio_m2": 3783
+      },
+      {
+        "date": "2026-02-12",
+        "precio_m2": 3755
+      },
+      {
+        "date": "2026-02-13",
+        "precio_m2": 3773
+      },
+      {
+        "date": "2026-02-14",
+        "precio_m2": 3764
+      },
+      {
+        "date": "2026-02-15",
+        "precio_m2": 3798
+      },
+      {
+        "date": "2026-02-16",
+        "precio_m2": 3771
+      },
+      {
+        "date": "2026-02-17",
+        "precio_m2": 3790
+      },
+      {
+        "date": "2026-02-18",
+        "precio_m2": 3780
+      },
+      {
+        "date": "2026-02-19",
+        "precio_m2": 3810
+      },
+      {
+        "date": "2026-02-20",
+        "precio_m2": 3812
+      },
+      {
+        "date": "2026-02-21",
+        "precio_m2": 3812
+      },
+      {
+        "date": "2026-02-22",
+        "precio_m2": 3815
+      },
+      {
+        "date": "2026-02-23",
+        "precio_m2": 3857
+      },
+      {
+        "date": "2026-02-24",
+        "precio_m2": 3852
+      },
+      {
+        "date": "2026-02-25",
+        "precio_m2": 3835
+      },
+      {
+        "date": "2026-02-26",
+        "precio_m2": 3857
+      },
+      {
+        "date": "2026-02-27",
+        "precio_m2": 3854
+      },
+      {
+        "date": "2026-02-28",
+        "precio_m2": 3884
+      },
+      {
+        "date": "2026-03-01",
+        "precio_m2": 3873
+      },
+      {
+        "date": "2026-03-02",
+        "precio_m2": 3848
+      },
+      {
+        "date": "2026-03-03",
+        "precio_m2": 3849
+      },
+      {
+        "date": "2026-03-04",
+        "precio_m2": 3851
+      },
+      {
+        "date": "2026-03-05",
+        "precio_m2": 3896
+      },
+      {
+        "date": "2026-03-06",
+        "precio_m2": 3878
+      },
+      {
+        "date": "2026-03-07",
+        "precio_m2": 3869
+      },
+      {
+        "date": "2026-03-08",
+        "precio_m2": 3845
+      },
+      {
+        "date": "2026-03-09",
+        "precio_m2": 3839
+      },
+      {
+        "date": "2026-03-10",
+        "precio_m2": 3830
+      },
+      {
+        "date": "2026-03-11",
+        "precio_m2": 3833
+      },
+      {
+        "date": "2026-03-12",
+        "precio_m2": 3857
+      },
+      {
+        "date": "2026-03-13",
+        "precio_m2": 3838
+      },
+      {
+        "date": "2026-03-14",
+        "precio_m2": 3841
+      },
+      {
+        "date": "2026-03-15",
+        "precio_m2": 3844
+      },
+      {
+        "date": "2026-03-16",
+        "precio_m2": 3869
+      },
+      {
+        "date": "2026-03-17",
+        "precio_m2": 3908
+      },
+      {
+        "date": "2026-03-18",
+        "precio_m2": 3924
+      },
+      {
+        "date": "2026-03-19",
+        "precio_m2": 3926
+      },
+      {
+        "date": "2026-03-20",
+        "precio_m2": 3944
+      },
+      {
+        "date": "2026-03-21",
+        "precio_m2": 3974
+      },
+      {
+        "date": "2026-03-22",
+        "precio_m2": 3946
+      },
+      {
+        "date": "2026-03-23",
+        "precio_m2": 3967
+      },
+      {
+        "date": "2026-03-24",
+        "precio_m2": 3967
+      },
+      {
+        "date": "2026-03-25",
+        "precio_m2": 3975
+      },
+      {
+        "date": "2026-03-26",
+        "precio_m2": 4002
+      },
+      {
+        "date": "2026-03-27",
+        "precio_m2": 3982
+      },
+      {
+        "date": "2026-03-28",
+        "precio_m2": 3952
+      },
+      {
+        "date": "2026-03-29",
+        "precio_m2": 3987
+      },
+      {
+        "date": "2026-03-30",
+        "precio_m2": 4009
+      },
+      {
+        "date": "2026-03-31",
+        "precio_m2": 4012
+      },
+      {
+        "date": "2026-04-01",
+        "precio_m2": 3990
+      },
+      {
+        "date": "2026-04-02",
+        "precio_m2": 3976
+      },
+      {
+        "date": "2026-04-03",
+        "precio_m2": 3995
+      },
+      {
+        "date": "2026-04-04",
+        "precio_m2": 3991
+      },
+      {
+        "date": "2026-04-05",
+        "precio_m2": 4034
+      },
+      {
+        "date": "2026-04-06",
+        "precio_m2": 4004
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "ref": "REF-1023",
+      "zone": "Salamanca",
+      "descripcion": "Piso 3hab 110m2",
+      "precio_anterior": 645000,
+      "precio_actual": 589000,
+      "variacion_pct": -8.7,
+      "portal": "Idealista",
+      "detectado": "2026-04-05 09:12",
+      "activa": true
+    },
+    {
+      "ref": "REF-1047",
+      "zone": "Chamberí",
+      "descripcion": "Ático 95m2",
+      "precio_anterior": 498000,
+      "precio_actual": 459000,
+      "variacion_pct": -7.8,
+      "portal": "Fotocasa",
+      "detectado": "2026-04-05 11:34",
+      "activa": true
+    },
+    {
+      "ref": "REF-1089",
+      "zone": "Retiro",
+      "descripcion": "Dúplex 140m2",
+      "precio_anterior": 712000,
+      "precio_actual": 675000,
+      "variacion_pct": -5.2,
+      "portal": "Idealista",
+      "detectado": "2026-04-04 16:20",
+      "activa": true
+    },
+    {
+      "ref": "REF-1012",
+      "zone": "Hortaleza",
+      "descripcion": "Piso 4hab 120m2",
+      "precio_anterior": 385000,
+      "precio_actual": 362000,
+      "variacion_pct": -6.0,
+      "portal": "Habitaclia",
+      "detectado": "2026-04-04 10:05",
+      "activa": true
+    },
+    {
+      "ref": "REF-1056",
+      "zone": "Tetuán",
+      "descripcion": "Piso 2hab 70m2",
+      "precio_anterior": 295000,
+      "precio_actual": 274000,
+      "variacion_pct": -7.1,
+      "portal": "Fotocasa",
+      "detectado": "2026-04-03 14:22",
+      "activa": true
+    },
+    {
+      "ref": "REF-1078",
+      "zone": "Arganzuela",
+      "descripcion": "Piso 3hab 90m2",
+      "precio_anterior": 340000,
+      "precio_actual": 315000,
+      "variacion_pct": -7.4,
+      "portal": "Idealista",
+      "detectado": "2026-04-03 09:55",
+      "activa": true
+    },
+    {
+      "ref": "REF-1034",
+      "zone": "Salamanca",
+      "descripcion": "Estudio 45m2",
+      "precio_anterior": 280000,
+      "precio_actual": 265000,
+      "variacion_pct": -5.4,
+      "portal": "Idealista",
+      "detectado": "2026-04-02 17:30",
+      "activa": true
+    },
+    {
+      "ref": "REF-1091",
+      "zone": "Carabanchel",
+      "descripcion": "Piso 3hab 85m2",
+      "precio_anterior": 225000,
+      "precio_actual": 205000,
+      "variacion_pct": -8.9,
+      "portal": "Habitaclia",
+      "detectado": "2026-04-02 11:15",
+      "activa": true
+    },
+    {
+      "ref": "REF-1067",
+      "zone": "Vallecas",
+      "descripcion": "Piso 2hab 68m2",
+      "precio_anterior": 189000,
+      "precio_actual": 175000,
+      "variacion_pct": -7.4,
+      "portal": "Fotocasa",
+      "detectado": "2026-04-01 13:40",
+      "activa": true
+    },
+    {
+      "ref": "REF-1045",
+      "zone": "Chamberí",
+      "descripcion": "Piso 3hab 100m2",
+      "precio_anterior": 520000,
+      "precio_actual": 489000,
+      "variacion_pct": -6.0,
+      "portal": "Idealista",
+      "detectado": "2026-04-01 09:20",
+      "activa": true
+    }
+  ]
+}

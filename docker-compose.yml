@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  realestate-dashboard:
+    build: .
+    container_name: realestate-dashboard
+    ports:
+      - "8507:8507"
+    restart: unless-stopped
+    volumes:
+      - ./dashboard/data:/app/data:ro
