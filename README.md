@@ -1,5 +1,7 @@
 # bi-realestate-intelligence
 
+> Own project by Manu (OpenClaw Labs), built and tested with demo data. Not a client deployment.
+
 > **On-premise property market intelligence platform** — automated price tracking, anomaly detection, and real-time alerts across major real estate portals.
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://python.org)
@@ -8,21 +10,6 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue?logo=postgresql)](https://postgresql.org)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker)](https://docker.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-**Live demo:** [openclawlabs-realestate.duckdns.org](https://openclawlabs-realestate.duckdns.org)
-
----
-
-## Business Impact
-
-| Metric | Before | After |
-|--------|--------|-------|
-| Analyst hours / week | 28h | 4h |
-| Price alerts detected | 0 | 847 / 90 days |
-| New acquisitions from alerts | 0 | 23 properties |
-| Market reaction time | 48–72h | < 2h |
-| Monthly tool cost | €3,690 | €0 |
-| **Payback period** | — | **1.6 months** |
 
 ---
 
@@ -89,7 +76,7 @@ docker-compose up -d
 - **Price anomaly detection** — Sliding window algorithm flags drops >5% within 48h per listing
 - **CRM integration** — Automatic lead creation in Witei via webhook on price alert trigger
 - **Zone intelligence** — Price/m² trends segmented by neighborhood, district, and municipality
-- **Full data ownership** — Zero cloud dependency; all data on the client's own infrastructure
+- **Full data ownership** — Zero cloud dependency; all data on your own infrastructure
 
 ---
 
@@ -97,7 +84,6 @@ docker-compose up -d
 
 - **New portal:** Write one Scrapy spider (~2–4h)
 - **New city:** Update zone configuration JSON (~30 min)
-- **Tested capacity:** 50,000 listings on a 4-core VPS
 
 ---
 
